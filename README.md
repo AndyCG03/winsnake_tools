@@ -1,4 +1,10 @@
-# WinSnake Tools
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AndyCG03/andy_clemente_portfolio/main/public/projects/card-winsnake.webp" alt="WinSnake Tools" width="100%">
+</p>
+
+<h1 align="center">WinSnake Tools</h1>
+
+<p align="center">Una mascota animada para el escritorio de Windows, con utilidades del sistema</p>
 
 <p align="center">
   <img src="assets/gif/winsnake.gif" alt="WinSnake Screenshot" width="600">
@@ -138,3 +144,9 @@ El aviso de copyright anterior y este aviso de permiso se incluirán en todas la
 
 EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O IMPLÍCITA.
 
+---
+
+<p align="center">
+  <sub>Desarrollado por <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
